@@ -1,9 +1,9 @@
-import { NamespaceManager } from "https://esm.sh/gh/antvaset/cql-npm/cql";
+import { NamespaceManager } from "https://esm.sh/@cqframework/cql@4.0.0-beta.1/cql";
 import {
   ModelManager,
   LibraryManager,
   CqlTranslator,
-} from "https://esm.sh/gh/antvaset/cql-npm/cql-to-elm";
+} from "https://esm.sh/@cqframework/cql@4.0.0-beta.1/cql-to-elm";
 import { librarySourceProvider, modelInfoProvider } from "./providers.js";
 
 const namespaceManager = new NamespaceManager();

@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>cql2elm ESM in web worker</title>
-</head>
-<body>
-<script>
-    new Worker("./worker.js", { type: "module" });
-</script>
+    <head>
+        <meta charset="UTF-8">
+        <title>cql2elm ESM in web worker</title>
+    </head>
+    <body>
+        <script>
+            new Worker("./worker.js", { type: "module" });
+        </script>
+        <h1>cql2elm ESM in web worker</h1>
+        <p>
+            Open the console to see the output from the web worker.
+        </p>
 </body>
 </html>

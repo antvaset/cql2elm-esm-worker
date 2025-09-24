@@ -2,7 +2,7 @@ import {
   createModelInfoProvider,
   createLibrarySourceProvider,
   stringAsSource,
-} from "https://esm.sh/gh/antvaset/cql-npm/cql-to-elm";
+} from "https://esm.sh/@cqframework/cql@4.0.0-beta.1/cql-to-elm";
 import { fetchSync } from "./utils.js";
 
 const supportedModels = [
@@ -10,7 +10,7 @@ const supportedModels = [
     id: "System",
     system: null,
     version: null,
-    url: "https://raw.githubusercontent.com/cqframework/clinical_quality_language/refs/heads/master/Src/java/model/src/main/resources/org/hl7/elm/r1/system-modelinfo.xml",
+    url: "https://raw.githubusercontent.com/cqframework/clinical_quality_language/refs/heads/master/Src/java/cql/src/commonMain/resources/org/hl7/elm/r1/system-modelinfo.xml",
   },
   {
     id: "FHIR",
